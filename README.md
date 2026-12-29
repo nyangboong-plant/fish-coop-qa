@@ -4,5 +4,6 @@
 - 한 컴퓨터의 두 창으로 같이 하기: https://nyangboong-plant.github.io/fish-coop-qa/?wire=local (한 창에서 방을 만들고, 다른 창에서 방 코드로 들어간다)
 - 두 손 판(앞발 둘에 하나씩 들고, 주전자로 붓는다): https://nyangboong-plant.github.io/fish-coop-qa/two/
 - 맨 처음 판: https://nyangboong-plant.github.io/fish-coop-qa/before/
+- 완성판(7일과 저녁, 엔딩까지. 주소 뒤에 ?day=3이나 ?evening=2를 붙이면 그때부터): https://nyangboong-plant.github.io/fish-coop-qa/full/
 
 빌드한 파일만 있다.
